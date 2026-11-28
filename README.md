@@ -8,6 +8,8 @@
 
 Paw Worker is a free desktop cat for macOS 13 or later. It moves its mouse when you move yours, taps its keyboard as you type, and falls asleep when you take a break. You can move it around the screen, pet it, and customize its coat, keyboard, and mouse colors.
 
+Paw Worker is written in Swift and renders its 3D scene with Metal.
+
 ### Installation
 
 1. Download the universal DMG from [GitHub Releases](https://github.com/cyprus-team/paw-worker/releases). It works on Macs with Apple silicon and Intel processors.
@@ -19,6 +21,8 @@ Paw Worker is a free desktop cat for macOS 13 or later. It moves its mouse when 
 ## RU
 
 Paw Worker — бесплатный кот для рабочего стола на macOS 13 и новее. Он двигает свою мышь, когда вы двигаете вашу, нажимает клавиши вместе с вами и засыпает, когда вы делаете перерыв. Кота можно перетаскивать по экрану, гладить и менять его окрас, цвет клавиатуры и мыши.
+
+Paw Worker написан на Swift и использует Metal для отрисовки 3D-сцены.
 
 ### Установка
 
